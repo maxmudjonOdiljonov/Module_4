@@ -1,0 +1,11 @@
+5. Future ning asosiy kamchiligi bu natijani olish uchun get()  metodi bilan  kopincha bloklanib  kutishga majbur bolasiz
+va bir nechta asinxron  vazifalarni zanjir qilib ulab quyish qiyin
+CompletableFuture esa vazifalarni zanjirlash mumkin shu metodlar orqali (thenApply, thenAccept, ...)
+
+
+6. Thread Pools  bu oldindan yaratilgan  threadlar toplami .Har safar yangi task kelganda yangi Thread yaratish orniga mavjud bolgan threadllardan foydalanadiNima uchun qo‘shilgan?
+      Javada thread pool yaratish executorservice orqali yaratiladi masalan Fixed thread pool , Cached Thread Pool, Single Thread Pool
+
+
+7. Javada Thread-safe collection larga misol ------> Vector , Stack , BlockingQueue implementatsiyalari (ArrayBlockingQueue, LinkedBlockingQueue)
+ConcurrentHashMap
